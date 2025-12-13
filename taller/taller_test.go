@@ -29,7 +29,6 @@ func ejecutarTest(t *testing.T, nombreTest string, metodo string, config ConfigT
 }
 
 // TEST 1: (10A, 10B, 10C)
-
 func Test1_Mutex(t *testing.T) {
 	config := ConfigTaller{NumPlazas: 5, NumMecanicos: 3, CochesA: 10, CochesB: 10, CochesC: 10}
 	ejecutarTest(t, "Test 1", "Mutex", config)
@@ -41,7 +40,6 @@ func Test1_WaitGroup(t *testing.T) {
 }
 
 // TEST 2: (20A, 5B, 5C)
-
 func Test2_Mutex(t *testing.T) {
 	config := ConfigTaller{NumPlazas: 5, NumMecanicos: 3, CochesA: 20, CochesB: 5, CochesC: 5}
 	ejecutarTest(t, "Test 2", "Mutex", config)
@@ -53,7 +51,6 @@ func Test2_WaitGroup(t *testing.T) {
 }
 
 // TEST 3: (5A, 5B, 20C)
-
 func Test3_Mutex(t *testing.T) {
 	config := ConfigTaller{NumPlazas: 5, NumMecanicos: 3, CochesA: 5, CochesB: 5, CochesC: 20}
 	ejecutarTest(t, "Test 3", "Mutex", config)
