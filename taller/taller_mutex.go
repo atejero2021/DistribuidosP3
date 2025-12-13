@@ -172,7 +172,7 @@ func (t *TallerMutex) faseRevision(coche *Coche) {
 	
 	t.logger.Log(coche, FaseRevision, Saliendo)
 
-	// FIN DEL PROCESO: Liberar todo.
+	// Liberar todo.
 	t.mu.Lock()
 	t.revisionLibre = true 
 	t.plazasLibres++       
